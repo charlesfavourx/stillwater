@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stillwater-event-journal"
+version = "0.1.0"
+description = "Verifiable event journal with optimistic concurrency and rebuildable projections"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+
+[project.scripts]
+stillwater = "stillwater.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["stillwater*"]
